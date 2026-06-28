@@ -1,3 +1,5 @@
+name: zmk-keyboard-adc-trackpoint
+
 build:
   settings:
     board_root: .

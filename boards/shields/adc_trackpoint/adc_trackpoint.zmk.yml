@@ -1,0 +1,9 @@
+file_format: "1"
+id: adc_trackpoint
+name: ADC Trackpoint
+type: shield
+url: https://github.com/wolfwood/adc-trackpoint-module/
+requires:
+  - xiao_ble
+features:
+  - pointer
